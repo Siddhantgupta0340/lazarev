@@ -101,6 +101,7 @@ nav button svg {
   align-items: center;
   text-align: center;
   padding: 0 2rem;
+  position: relative; 
 }
 
 #page1 h1 {
@@ -144,21 +145,22 @@ nav button svg {
   border: none;
   padding: 0.2rem;
 }
-#moving-div{
+#moving-div {
   margin-top: 10vh;
-  position: absolute;
-  bottom: 3%;
- white-space: nowrap;
- padding: 2vw;
- overflow: hidden;
- width: 44%;
+  position: relative;  
+  white-space: nowrap;
+  padding: 2vw;
+  overflow: hidden;
+  width: 44%;
+  z-index: 3;
 }
-#moving-div .move{
-   display: inline-block;
-   animation-name:mobe;
-   animation-duration: 9s;
-   animation-timing-function: linear;  
-   animation-iteration-count: infinite;
+
+#moving-div .move {
+  display: inline-block;
+  animation-name: mobe;
+  animation-duration: 9s;
+  animation-timing-function: linear;  
+  animation-iteration-count: infinite;
 }
 #moving-div .move img{
   height: 1vw;
@@ -198,29 +200,3 @@ nav button svg {
   background-color: #111;
 }
 
-/* Responsive adjustments
-@media (max-width: 1024px) {
-  .nav-part2 {
-    gap: 1rem;
-  }
-  #page1 h1 {
-    font-size: 6vw;
-  }
-  #page1 svg {
-    height: 5vw;
-    width: 5vw;
-  }
-}
-
-@media (max-width: 768px) {
-  .nav-part2 {
-    display: none; 
-  }
-  nav button {
-    padding: 0.5rem 1rem;
-    font-size: 0.8rem;
-  }
-  #page1 h1 {
-    font-size: 8vw;
-  }
-} */
